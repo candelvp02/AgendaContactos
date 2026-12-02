@@ -1,0 +1,15 @@
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\bin\Debug\net9.0\AgendaContactos.exe
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\bin\Debug\net9.0\AgendaContactos.deps.json
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\bin\Debug\net9.0\AgendaContactos.runtimeconfig.json
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\bin\Debug\net9.0\AgendaContactos.dll
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\bin\Debug\net9.0\AgendaContactos.pdb
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\AgendaContactos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\AgendaContactos.AssemblyInfoInputs.cache
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\AgendaContactos.AssemblyInfo.cs
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\AgendaContactos.csproj.CoreCompileInputs.cache
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\AgendaContactos.dll
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\refint\AgendaContactos.dll
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\AgendaContactos.pdb
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\AgendaContactos.genruntimeconfig.cache
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\ref\AgendaContactos.dll
+C:\Users\perey\source\repos\AgendaContactos\AgendaContactos\obj\Debug\net9.0\AgendaCo.642443AD.Up2Date
